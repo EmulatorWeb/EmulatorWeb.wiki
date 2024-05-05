@@ -1,5 +1,3 @@
-# 1 - How to add games to EmulatorWeb (Slow but reliable method)
-
 [< Back to Home](./)
 
 ## Step 1: Download a game ROM
